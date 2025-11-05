@@ -1,0 +1,60 @@
+.parent{
+    width:100%;
+    height:60px;
+    background-color: #3d5786;
+    display: flex;
+    align-items:center;
+    justify-content:space-around;
+}
+.c2
+{
+    width:40%;
+    display:flex;
+    align-items: center;
+    justify-content:space-between;
+    COLOR:WHITE;
+}
+.c1
+{
+    width:40%;
+     COLOR:WHITE;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.hero
+{
+width:100%;
+    height:100vh;
+    background-color: #182132;
+    display: flex;
+    align-items:center;
+    justify-content:space-around;
+}
+.texts
+{
+    width:40%;
+    height: 60%;
+}
+.image{
+    width:400px;
+    height:400px;
+    background-color: #13181f;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+h1
+{
+    color:white;
+    font-size:60px;
+}
+p{
+    color:#155fdd;
+}
+.img{
+    border-radius:100%;
+    height:400px;
+    width:400px;
+}
